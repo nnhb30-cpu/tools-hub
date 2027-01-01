@@ -4,13 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>الشروط والأحكام — Tools Hub</title>
+  <meta name="description" content="شروط استخدام بوابة Tools Hub وأداتي A Studio وفحص المدونات وحدود الباقة المجانية." />
+  <meta name="theme-color" content="#0f1216" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:title" content="الشروط والأحكام — Tools Hub" />
+  <meta property="og:description" content="شروط استخدام بوابة الأدوات والروابط المرتبطة بها." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f1216'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial,sans-serif' font-weight='bold' fill='%23f5b942' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./hub.css" />
 </head>
 <body>
-  <main class="hub-page">
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+  <div class="hub-page">
     <header class="hub-hero">
       <div class="hub-top">
-        <span class="hub-pill">استخدام مسؤول • بدون تكلفة تشغيل</span>
+        <span class="hub-pill">استخدام مسؤول</span>
         <div class="hub-brand">Tools Hub<strong>بوابة الأدوات</strong></div>
       </div>
 
@@ -21,11 +29,14 @@
 
       <nav class="hub-nav" aria-label="روابط سريعة">
         <a class="hub-link" href="./index.html">الرئيسية</a>
-        <a class="hub-link" href="https://video-downloader-ai.vercel.app" target="_blank" rel="noopener">A Studio</a>
+        <a class="hub-link" href="https://video-downloader-ai.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="A Studio (يفتح في تبويب جديد)">A Studio</a>
+        <a class="hub-link" href="https://blog-inspection-tool.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="فحص المدونات (يفتح في تبويب جديد)">فحص المدونات</a>
         <a class="hub-link" href="./privacy.html">الخصوصية والحدود</a>
-        <a class="hub-link active" href="./terms.html">الشروط والأحكام</a>
+        <a class="hub-link active" href="./terms.html" aria-current="page">الشروط والأحكام</a>
       </nav>
     </header>
+
+    <main id="main" tabindex="-1">
 
     <section class="hub-section">
       <div class="section-head">
@@ -56,13 +67,16 @@
       </p>
     </section>
 
+    </main>
+
     <footer class="hub-footer">
       <span>الاستخدام والروابط الخارجية تخضع لحقوق أصحابها.</span>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="روابط التذييل">
         <a href="./index.html">الرئيسية</a>
         <a href="./privacy.html">الخصوصية والحدود</a>
-      </div>
+        <a href="./terms.html">الشروط والأحكام</a>
+      </nav>
     </footer>
-  </main>
+  </div>
 </body>
 </html>
