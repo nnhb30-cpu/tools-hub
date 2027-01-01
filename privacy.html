@@ -11,6 +11,8 @@
   <meta property="og:title" content="الخصوصية والحدود — Tools Hub" />
   <meta property="og:description" content="كيف نتعامل مع بياناتك في بوابة الأدوات، وحدود الاستخدام المجانية الحالية." />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f1216'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial,sans-serif' font-weight='bold' fill='%23f5b942' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E" />
+  <link rel="canonical" href="https://tools-hub-three-phi.vercel.app/privacy.html" />
+  <meta property="og:url" content="https://tools-hub-three-phi.vercel.app/privacy.html" />
   <link rel="stylesheet" href="./hub.css" />
 </head>
 <body>
@@ -61,11 +63,11 @@
     <section class="hub-section" id="limits">
       <div class="section-head">
         <h2>2. حدود الباقة المجانية الحالية</h2>
-        <span class="hub-count">محدث</span>
+        <span class="hub-count">آخر تحديث: 1 يناير 2027</span>
       </div>
       <div class="soon-grid">
-        <div class="soon-card"><strong>الحد الأقصى للملف السحابي:</strong> 35 MB للمقطع الواحد.</div>
-        <div class="soon-card"><strong>الحد الأقصى للمقاطع السحابية:</strong> 15 مقطعاً لكل حساب.</div>
+        <div class="soon-card"><strong>الحد الأقصى للملف السحابي:</strong> 50 MB للمقطع الواحد.</div>
+        <div class="soon-card"><strong>الحد الأقصى للمقاطع السحابية:</strong> 30 مقطعاً لكل حساب.</div>
         <div class="soon-card"><strong>عند تجاوز الحد:</strong> يبقى المقطع متاحاً محلياً أو للتنزيل، والباقات الأعلى ستتوفر مستقبلاً عند إطلاق الاشتراكات.</div>
       </div>
     </section>
@@ -77,6 +79,38 @@
       <p class="hub-sub">
         قد تحتوي البوابة على روابط لأدوات أو مدونات خارجية (مثل مدونتي السياحة الدينية والسياحة في السعودية على بلوجر). تخضع تلك المواقع لسياسات الخصوصية الخاصة بها، ونتجنب أي استخدام يخالف حقوق الملكية.
       </p>
+    </section>
+
+    <section class="hub-section">
+      <div class="section-head">
+        <h2>4. ما البيانات التي تُعالج وأين</h2>
+      </div>
+      <div class="tools-grid">
+        <article class="tool-card">
+          <h3>الحساب والمقاطع السحابية</h3>
+          <p>
+            عند إنشاء حساب في A Studio يُحفظ بريدك الإلكتروني وبيانات تسجيل الدخول لدى مزود المصادقة والتخزين Supabase، وتُحفظ المقاطع التي تختار رفعها في حاوية خاصة لا يصل إليها إلا حسابك. تبقى المقاطع محفوظة حتى تحذفها بنفسك من الأداة.
+          </p>
+        </article>
+        <article class="tool-card">
+          <h3>جلب الفيديو من رابط</h3>
+          <p>
+            عند استخدام جلب الفيديو من رابط، يُرسل الرابط الذي تدخله إلى خدمة استخراج خارجية (RapidAPI) لجلب معلومات الفيديو، ولا يُرفع المقطع إلى حسابك السحابي إلا بعد تأكيدك.
+          </p>
+        </article>
+        <article class="tool-card">
+          <h3>الاستضافة والتخزين المحلي</h3>
+          <p>
+            تُستضاف البوابة والأدوات على Vercel، وقد تعالج سجلات الخادم التقنية المعتادة مثل عنوان IP ونوع المتصفح لأغراض التشغيل والأمان. تحفظ الأداة مقاطع الضيف وإعداداتها محليًا في متصفحك (IndexedDB)، ويمكنك حذفها من المتصفح في أي وقت.
+          </p>
+        </article>
+        <article class="tool-card">
+          <h3>حذف بياناتك والتواصل</h3>
+          <p>
+            يمكنك حذف مقاطعك السحابية من داخل A Studio. لطلب حذف حسابك أو الاستفسار عن بياناتك، تواصل معنا عبر <a href="https://github.com/nnhb30-cpu" target="_blank" rel="noopener noreferrer">حساب GitHub الخاص بالمشروع</a>.
+          </p>
+        </article>
+      </div>
     </section>
 
     </main>
