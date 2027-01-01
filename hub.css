@@ -30,6 +30,49 @@ body {
   gap: 20px;
 }
 
+.hub-page main {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 16px;
+  top: -60px;
+  z-index: 10;
+  background: var(--gold);
+  color: #14171c;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 0 0 10px 10px;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus-visible {
+  top: 0;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.hub-link:hover,
+.btn-outline:hover,
+.blog-card:hover {
+  border-color: var(--gold);
+}
+
+.btn-gold:hover {
+  filter: brightness(1.07);
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
 .hub-hero,
 .hub-section,
 .hub-footer {
@@ -90,6 +133,9 @@ h1 {
 }
 
 .hub-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   text-decoration: none;
   color: var(--text);
   background: var(--surface-2);
@@ -110,6 +156,8 @@ h1 {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-bottom: 14px;
 }
 
@@ -121,7 +169,7 @@ h1 {
 .tools-grid,
 .blog-links {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
   gap: 14px;
 }
 
@@ -137,6 +185,7 @@ h1 {
 .tool-meta {
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 10px;
 }
@@ -160,6 +209,9 @@ h1 {
 
 .btn-gold,
 .btn-outline {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   text-decoration: none;
   padding: 10px 14px;
   border-radius: 10px;
@@ -179,7 +231,7 @@ h1 {
 
 .soon-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
   gap: 10px;
 }
 
@@ -212,10 +264,33 @@ h1 {
 
 .footer-links {
   display: flex;
-  gap: 14px;
+  flex-wrap: wrap;
+  gap: 6px 14px;
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--gold);
   text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .hub-page {
+    padding: 16px 12px 32px;
+  }
+
+  .hub-hero,
+  .hub-section,
+  .hub-footer {
+    padding: 16px;
+    border-radius: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skip-link {
+    transition: none;
+  }
 }
